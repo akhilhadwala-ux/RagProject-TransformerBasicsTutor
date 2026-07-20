@@ -334,6 +334,15 @@ streamlit run app.py
 * Multi-modal RAG
 
 ---
+##  Acknowledgments
+
+This project uses a Transformer Architecture PDF as the knowledge source for demonstrating Retrieval-Augmented Generation (RAG).
+
+The document is an excerpt from an O'Reilly publication and is used solely for educational and learning purposes.
+
+All rights to the original content belong to the respective authors and publisher.
+
+If you wish to use this project, please replace the PDF with your own document or obtain the original from the official publisher.
 
 #  Author
 
