@@ -1,6 +1,6 @@
 # 📚 Transformer Architecture Tutor using RAG (Retrieval-Augmented Generation)
 
-## 🚀 Project Overview
+##  Project Overview
 
 This project is an intelligent **Retrieval-Augmented Generation (RAG)** application that answers questions related to **Transformer Architecture** using a PDF as its knowledge source.
 
@@ -10,7 +10,7 @@ The application combines **Hybrid Search**, **Maximum Marginal Relevance (MMR)**
 
 ---
 
-# 🎯 Problem Statement
+#  Problem Statement
 
 Large Language Models often generate inaccurate or outdated responses when domain-specific knowledge is required.
 
@@ -24,20 +24,20 @@ The objective of this project is to build a Retrieval-Augmented Generation (RAG)
 
 ---
 
-# 🌟 Features
+#  Features
 
-* 📄 PDF-based Question Answering
-* 🔍 Hybrid Search (Dense + Sparse Retrieval)
-* 📌 Maximum Marginal Relevance (MMR) Retrieval
-* 🏆 Cross-Encoder Re-ranking
-* 🤖 Groq GPT-OSS-120B Integration
-* ⚡ Streamlit Interactive Chat Interface
-* 💬 Chat History Support
-* 📚 Retrieved Context Viewer
+*  PDF-based Question Answering
+*  Hybrid Search (Dense + Sparse Retrieval)
+*  Maximum Marginal Relevance (MMR) Retrieval
+*  Cross-Encoder Re-ranking
+*  Groq GPT-OSS-120B Integration
+*  Streamlit Interactive Chat Interface
+*  Chat History Support
+*  Retrieved Context Viewer
 
 ---
 
-# 🏗️ System Architecture
+#  System Architecture
 
 ```text
                   PDF Document
@@ -90,7 +90,7 @@ RAG-Transformer-Tutor/
 
 ---
 
-# 🔄 Project Workflow
+#  Project Workflow
 
 ## Step 1 – PDF Loading
 
@@ -250,7 +250,7 @@ The application hides intermediate reasoning while providing concise, context-gr
 
 ---
 
-# 📦 Installation
+#  Installation
 
 Clone the repository
 
@@ -272,7 +272,7 @@ GROQ_API_KEY=your_api_key
 
 ---
 
-# ▶️ Running the Project
+#  Running the Project
 
 ### Step 1
 
@@ -306,7 +306,7 @@ streamlit run app.py
 
 ---
 
-# 💡 Key Learnings
+#  Key Learnings
 
 * Retrieval-Augmented Generation (RAG)
 * Dense and Sparse Embeddings
@@ -320,7 +320,7 @@ streamlit run app.py
 
 ---
 
-# 🔮 Future Enhancements
+#  Future Enhancements
 
 * Multi-PDF Support
 * Upload Your Own Documents
@@ -335,7 +335,7 @@ streamlit run app.py
 
 ---
 
-# 👨‍💻 Author
+#  Author
 
 **Hadwala Akhil**
 
@@ -343,6 +343,6 @@ Data Science | Machine Learning | Generative AI | Retrieval-Augmented Generation
 
 ---
 
-# ⭐ Key Takeaway
+#  Key Takeaway
 
 > This project demonstrates a production-style Retrieval-Augmented Generation (RAG) pipeline by combining Hybrid Search, MMR Retrieval, Cross-Encoder Re-ranking, Qdrant Vector Database, and Groq's GPT-OSS-120B model to deliver accurate, context-grounded answers from a custom knowledge base.
