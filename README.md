@@ -1,1 +1,1 @@
-# RagProject-TransformerBasicsTutor
+# RAG-Project-TransformerBasicsTutor
