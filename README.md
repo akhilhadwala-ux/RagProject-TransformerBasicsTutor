@@ -1,4 +1,4 @@
-# 📚 Transformer Architecture Tutor using RAG (Retrieval-Augmented Generation)
+#  Transformer Architecture Tutor using RAG (Retrieval-Augmented Generation)
 
 ##  Project Overview
 
